@@ -10,6 +10,11 @@ I’m studying Java at Runtime after earning a bachelor’s degree in Radio Engi
 
 **Core skills** · Object-oriented programming, Java Collections, data structures and algorithms
 
+**Java backend curriculum at Runtime**
+
+![Spring Core](https://img.shields.io/badge/Spring_Core-347534?style=flat-square&logo=spring&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-347534?style=flat-square&logo=springboot&logoColor=white) ![Spring MVC](https://img.shields.io/badge/Spring_MVC-347534?style=flat-square&logo=spring&logoColor=white) ![Spring Data](https://img.shields.io/badge/Spring_Data-347534?style=flat-square&logo=spring&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-347534?style=flat-square&logo=springsecurity&logoColor=white)  
+![REST API](https://img.shields.io/badge/REST_API-195F90?style=flat-square&logo=openapiinitiative&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-605645?style=flat-square&logo=hibernate&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-9C2544?style=flat-square&logo=apachemaven&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-144751?style=flat-square&logo=gradle&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1266B3?style=flat-square&logo=docker&logoColor=white) ![JUnit 5](https://img.shields.io/badge/JUnit_5-286348?style=flat-square&logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-356A58?style=flat-square)
+
 ## Featured projects
 
 | Project | What it does | Key concepts |
